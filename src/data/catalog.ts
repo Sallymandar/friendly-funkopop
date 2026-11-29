@@ -178,6 +178,27 @@ export const figures: Figure[] = [
     editionSize: 9500,
     line: "Pop!",
   }),
+  fig({
+    id: "F000128",
+    number: "2127",
+    name: "Gaear Grimsrud",
+    character: "Gaear Grimsrud",
+    characterKey: "gaear-grimsrud",
+    series: "Movies",
+    license: "Fargo",
+    year: 2026,
+    familyId: "gaear-grimsrud-fargo",
+    variant: "Standard",
+    finish: "matte",
+    palette: { head: "#D2B48C", body: "#F0E68C", accent: "#2F4F4F" },
+    base: 0,
+    seed: 128,
+    notes: "Pop! Movies mold of Gaear Grimsrud from Fargo, put on sale around November 27 2026. Source: Funko shop and retailer announcements. Guide average is not a logged sale.",
+    size: "Standard",
+    production: "In production",
+    msrp: 14.99,
+    line: "Pop!",
+  }),
 ];
 
 export const sets: SetList[] = [
