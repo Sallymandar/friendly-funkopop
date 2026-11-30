@@ -199,6 +199,27 @@ export const figures: Figure[] = [
     msrp: 14.99,
     line: "Pop!",
   }),
+  fig({
+    id: "F000129",
+    number: "2570",
+    name: "Saul with Nico Robin",
+    character: "Jaguar D. Saul",
+    characterKey: "saul-nico-robin",
+    series: "Animation",
+    license: "One Piece",
+    year: 2026,
+    familyId: "saul-nico-robin-onepiece",
+    variant: "Super",
+    finish: "matte",
+    palette: { head: "#FF8C00", body: "#F5DEB3", accent: "#000000" },
+    base: 0,
+    seed: 129,
+    notes: "Pop! Super 6-inch Animation mold of Jaguar D. Saul holding young Nico Robin from One Piece, put on sale November 30 2026. Source: Funko shop, FYE, and retailer announcements. Guide average is not a logged sale.",
+    size: "6-inch",
+    production: "In production",
+    msrp: 24.99,
+    line: "Pop!",
+  }),
 ];
 
 export const sets: SetList[] = [
