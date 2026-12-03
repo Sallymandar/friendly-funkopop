@@ -351,7 +351,7 @@ export const figures: Figure[] = [
     production: "In production",
     msrp: 0,
     line: "Bitty Pop",
-
+  }),
   fig({
     id: "F000136",
     number: "2473",
