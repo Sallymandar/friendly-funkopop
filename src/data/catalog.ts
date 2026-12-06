@@ -787,7 +787,7 @@ export const figures: Figure[] = [
   }),
   fig({
     id: "F000156",
-    number: "880",
+    number: "n/a",
     name: "Darth Vader (50th Anniversary)",
     character: "Darth Vader",
     characterKey: "darth-vader-50th",
@@ -808,7 +808,7 @@ export const figures: Figure[] = [
   }),
   fig({
     id: "F000157",
-    number: "881",
+    number: "n/a",
     name: "Princess Leia (50th Anniversary)",
     character: "Princess Leia",
     characterKey: "princess-leia-50th",
@@ -829,7 +829,7 @@ export const figures: Figure[] = [
   }),
   fig({
     id: "F000158",
-    number: "882",
+    number: "n/a",
     name: "Obi-Wan Kenobi (50th Anniversary)",
     character: "Obi-Wan Kenobi",
     characterKey: "obi-wan-kenobi-50th",
@@ -850,7 +850,7 @@ export const figures: Figure[] = [
   }),
   fig({
     id: "F000159",
-    number: "883",
+    number: "n/a",
     name: "Han Solo with Blaster (50th Anniversary)",
     character: "Han Solo",
     characterKey: "han-solo-blaster-50th",
@@ -871,7 +871,7 @@ export const figures: Figure[] = [
   }),
   fig({
     id: "F000160",
-    number: "884",
+    number: "n/a",
     name: "Luke Skywalker (50th Anniversary)",
     character: "Luke Skywalker",
     characterKey: "luke-skywalker-50th",
